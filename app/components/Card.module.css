@@ -1,11 +1,14 @@
 .card {
-  background: paleturquoise;
-  border-radius: 16px;
+  background: transparent;
+  border-radius: none;
   padding: 1.5rem;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
   transition:
     transform 0.15s ease,
     box-shadow 0.15s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 .card:hover {
   transform: translateY(-4px);

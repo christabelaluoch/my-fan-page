@@ -7,6 +7,7 @@ export const items = [
     emoji: "🍍",
     genre: "Comedy",
     image: "/spongebob.png",
+    glowColor: "rgba(255, 234, 0, 0.7)",
   },
   {
     id: 2,
@@ -17,6 +18,7 @@ export const items = [
     emoji: "😅",
     genre: "Slapstick comedy",
     image: "/Ed,Edd and Eddy.png",
+    glowColor: "rgba(255, 127, 80, 0.7)",
   },
   {
     id: 3,
@@ -27,16 +29,18 @@ export const items = [
     emoji: "🌸",
     genre: "Superhero",
     image: "/Powerpuff girls.png",
+    glowColor: "rgba(255, 105, 180, 0.7)",
   },
   {
     id: 4,
     name: "My Gym Partner Is A Monkey",
     blurb:
-      "A regular middle schooler is accidentally enrolled in an all animal academy due to a clerical error and must survive along side his chaotic bestfriend who is a monkey",
+      "A regular middle schooler is accidentally enrolled in an all animal academy due to a clinical error and must survive along side his chaotic bestfriend who is a monkey",
     rating: 5,
     emoji: "🐒",
     genre: "Comedy",
     image: "/my gym partner is a monkey.png",
+    glowColor: "rgba(255, 234, 0, 0.7)",
   },
   {
     id: 5,
@@ -47,6 +51,8 @@ export const items = [
     emoji: "🎀",
     genre: "Fairytale",
     image: "/Barbie.png",
+    glowColor: "rgba(220, 40, 124, 0.7)",
+
   },
   {
     id: 6,
@@ -57,5 +63,7 @@ export const items = [
     emoji: "🗡️",
     genre: "Action",
     image: "/Samurai Jack.png",
+    glowColor: "rgba(79, 6, 40, 0.21)",
+
   },
 ];

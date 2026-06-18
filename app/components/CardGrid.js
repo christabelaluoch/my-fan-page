@@ -10,6 +10,7 @@ export default function CardGrid({ items }) {
           href={`/faves/${item.id}`} 
           key={item.id} 
           className={styles.cardLink}
+          style={{ "--hover-glow": item.glowColor || "rgba(0, 210, 255, 0.6)" }}
         >
         <Card
           key={item.id}

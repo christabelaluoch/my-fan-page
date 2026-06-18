@@ -8,11 +8,14 @@ body {
   font-family: system-ui, sans-serif;
   line-height: 1.6;
   color: #0b0b0e;
-  background: rgb(245, 232, 216);
+  background: rgb(232, 235, 209);
   padding: 2rem;
+  
 }
 
 h1 {
   font-size: 2rem;
-  color: blue;
+  color: rgb(9, 126, 40);
+  
 }
+

@@ -6,7 +6,7 @@ export default function LikeButton() {
   const [liked, setLiked] = useState(false);
 
   return (
-    <button onClick={(e) =>{e.stopPropagation(); setLiked(!liked)}}>
+    <button onClick={(e) =>{e.preventDefault(); setLiked(!liked)}}>
       {liked ? "❤️ Liked" : "🤍 Like"}
     </button>
   );
