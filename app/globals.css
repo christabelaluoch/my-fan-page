@@ -1,0 +1,18 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #0b0b0e;
+  background: rgb(245, 232, 216);
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+  color: blue;
+}
